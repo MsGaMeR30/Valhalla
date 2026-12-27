@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101426">
+  <title>Valhalla — Download</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; color: #f3f4ff;
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      background: radial-gradient(circle at 20% 10%, #34305e, transparent 38%),
+                  linear-gradient(135deg, #090d19, #171b32);
+    }
+    .card {
+      width: min(620px, 100%); padding: 42px 34px; text-align: center;
+      border: 1px solid #414568; border-radius: 24px;
+      background: rgba(20, 25, 48, .92);
+      box-shadow: 0 24px 80px rgba(0,0,0,.38);
+    }
+    .symbol { font-size: 54px; margin-bottom: 8px; }
+    h1 { margin: 0; font-size: clamp(2.2rem, 8vw, 3.5rem); letter-spacing: .08em; }
+    .tag { color: #b6b9d5; margin: 8px 0 26px; }
+    p { color: #d6d9ec; line-height: 1.7; }
+    .download {
+      display: inline-block; margin: 18px 0 8px; padding: 14px 24px;
+      border-radius: 12px; color: #101426; background: #a99bff;
+      font-weight: 750; text-decoration: none; transition: .2s;
+    }
+    .download:hover { transform: translateY(-2px); background: #c0b7ff; }
+    .filename { color: #aeb4d1; font-size: .9rem; }
+    .note {
+      margin-top: 24px; padding: 14px; border-radius: 12px;
+      background: #252b49; color: #c8cde6; font-size: .9rem;
+    }
+    footer { margin-top: 28px; color: #858cae; font-size: .8rem; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="symbol">⚔️</div>
+    <h1>VALHALLA</h1>
+    <div class="tag">Your journey begins here.</div>
+    <p>
+      Download the Python source file for the Valhalla project.
+      Save it to your computer and open it with Python to run the program.
+    </p>
+    <a class="download" href="Valhalla.py" download="Valhalla.py">⬇ Download Python File</a>
+    <div class="filename">File: Valhalla.py</div>
+    <div class="note">
+      You need Python installed on your computer to run a <code>.py</code> file.
+      This page shares the source code; it does not run Python in the browser.
+    </div>
+    <footer>VALHALLA · Python project</footer>
+  </main>
+</body>
+</html>
